@@ -1,0 +1,78 @@
+/* 1. Global Styles */
+body {
+    background-color: #f4f7f9;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-title {
+    margin-bottom: 40px;
+    color: #333;
+}
+
+/* 2. The Container (The "Box" for cards) */
+.container {
+    display: flex;
+    flex-wrap: wrap; /* This allows cards to wrap to the next line */
+    justify-content: center;
+    gap: 25px;
+    max-width: 1200px;
+}
+
+/* 3. The Card Styling */
+.card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px; /* Desktop width */
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    box-sizing: border-box; /* Crucial for responsiveness */
+}
+
+.profile-pic {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover; /* Keeps image from stretching */
+    margin-bottom: 15px;
+    border: 3px solid #eee;
+}
+
+.name { margin: 10px 0 5px; font-size: 1.2rem; }
+.role { color: #888; font-size: 0.9rem; margin-bottom: 15px; }
+.text { font-size: 0.95rem; line-height: 1.5; color: #555; }
+.stars { color: #ffc107; margin-top: 15px; font-size: 1.1rem; }
+
+/* 4. Responsive Rules (Breakpoints) */
+
+/* Tablet View: Shows 2 cards */
+@media screen and (max-width: 900px) {
+    .card {
+        width: 45%; 
+    }
+}
+
+/* Mobile View: Shows 1 card */
+@media screen and (max-width: 600px) {
+    .card {
+        width: 100%; 
+    }
+}
+
+.container {
+    display: flex;
+    flex-wrap:  wrap;  /* THIS IS THE FIX */
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    width: 300px;
+    flex-grow: 1;
+    max-width: 350px;
+}
